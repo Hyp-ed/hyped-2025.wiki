@@ -7,11 +7,12 @@
 * [Home](https://github.com/Hyp-ed/hyped-2025/wiki)
 * Admin
   * [How to Add and Edit Pages on the Wiki](https://github.com/Hyp-ed/hyped-2025/wiki/How-to-Add-and-Edit-Pages-on-the-Wiki)
+  * [Pull Requests & Code Reviews](https://github.com/Hyp-ed/hyped-2025/wiki/Pull-Requests-&-Code-Reviews)
   * [Using Slack](https://github.com/Hyp-ed/hyped-2025/wiki/Using-Slack)
 * Technical Guides
-  * [Using `git` and GitHub](https://github.com/Hyp-ed/hyped-2025/wiki/Using-git-and-GitHub)
-  * [`git` Commands](https://github.com/Hyp-ed/hyped-2025/wiki/Git-Commands)
-  * [Pull Requests & Code Reviews](https://github.com/Hyp-ed/hyped-2025/wiki/Pull-Requests-&-Code-Reviews)
+  * `git`
+    * [Using `git` and GitHub](https://github.com/Hyp-ed/hyped-2025/wiki/Using-git-and-GitHub)
+    * [`git` Commands](https://github.com/Hyp-ed/hyped-2025/wiki/Git-Commands)
 * Projects & Subsystems
   * Telemetry
     * [What is Telemetry?](https://github.com/Hyp-ed/hyped-2025/wiki/What-is-Telemetry)
