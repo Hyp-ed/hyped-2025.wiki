@@ -4,6 +4,8 @@ This wiki is the central knowledge base for the HYPED Software team. It contains
 
 **Please keep this up-to-date with documentation for your projects!**
 
+Before contributing, please have a quick read over the [How to Add and Edit Pages on the Wiki](https://github.com/Hyp-ed/hyped-2025/wiki/How-to-Add-and-Edit-Pages-on-the-Wiki) page.
+
 ***
 
 _You may find useful information in previous year's wikis. If you do, please consider copying it into this one:_
