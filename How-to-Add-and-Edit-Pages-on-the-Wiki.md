@@ -3,7 +3,7 @@
 The wiki is actually a completely separate `git` repository of markdown files and images that you can clone by running:
 
 ```
-$ git clone git@github.com:Hyp-ed/hyped-2025.wiki.git
+git clone https://github.com/Hyp-ed/hyped-2025.wiki.git
 ```
 
 **All text wiki files must be in markdown!** 
