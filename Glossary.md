@@ -1,0 +1,30 @@
+Alphabetically sorted collection of terms and abbreviations used in the Software team. Please insert new entries in the appropriate place.
+
+- __ADC__: [_analog-to-digital converter_](https://en.wikipedia.org/wiki/Analog-to-digital_converter)
+- __BBB__: [_BeagleBone Black_](https://beagleboard.org/black/), computer that controls the pod
+- __BMS__: _battery management system_, fetches and monitors battery data
+- __CAN__: [_controller area network_](https://en.wikipedia.org/wiki/CAN_bus), hardware communication protocol used by Sensors
+- __CFRP__: [_carbon-fibre-reinforced polymers_](https://en.wikipedia.org/wiki/Carbon-fiber-reinforced_polymers)
+- __DLIM__/__DSLIM__: _Double-sided LIM_
+- __GPIO__: [_general purpose input/output_](https://en.wikipedia.org/wiki/General-purpose_input/output), hardware communication protocol used by Sensors
+- __I2C__: [_inter-integrated curicuit_](https://en.wikipedia.org/wiki/I%C2%B2C), hardware communication interface used by Sensors
+- __IMD__: [_isolation monitoring device_](https://en.wikipedia.org/wiki/Insulation_monitoring_device)
+- __IMU__: [_inertial measurement unit_](https://en.wikipedia.org/wiki/Inertial_measurement_unit), sensor to measure force and thereby acceleration
+- __INFRA__: _infrastructure_, project responsible for overall system communications, planning and DX
+- __IO__ (__I/O__): _input/output_, generally speaking refers to any form of hardware interface
+- __Keyence__: optical stripe sensor used to measure displacement
+- __LIM__: [_Linear induction motor_](https://en.wikipedia.org/wiki/Linear_induction_motor)
+- __MGT__: _management_, used to mark commit messages for example
+- __MQTT__: [_a messaging protocol for IoT devices_](https://mqtt.org/), used by Telemetry for communicating between the pod and the base station
+- __NAV__: _navigation_, subsystem and project
+- __Nucleo board__: see STM board below
+- __Rocket M2__: industrial wireless access point used to connect pod and base station
+- __SNS__: _sensors_, subsystem and project
+- __SPI__: _serial peripheral interface_, hardware communication protocol used by Sensors
+- __SSH__: _secure shell_, cryptographic network protocol for operating services securely over an unsecure network; used to control computers (e.g. the BBB) remotely
+- __SLIM__: _Single-sided LIM_
+- __SSR__: emergency shut off switch controlled by GPIO pins to (de-)activate high power. (used [here](https://github.com/Hyp-ed/hyped-2022/blob/master/src/sensors/gpio_manager.cpp#L29-L44))
+- __STM__: _state machine_, subsystem and project
+- __STM (board)__: _STM32F207 Nucleo-144 board_ containing the STM32F207ZGT6 micro controller; used for the Motor Controllers project where it is supposed to fake data like it's coming from Hall Effect sensors
+- __TCP__: _transmission control protocol_, one of the main protocols used for point-to-point connection between computers
+- __TEL__: _telemetry_, subsystem and project
