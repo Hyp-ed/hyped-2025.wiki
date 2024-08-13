@@ -8,6 +8,10 @@
 * Admin
   * [How to Add and Edit Pages on the Wiki](https://github.com/Hyp-ed/hyped-2025/wiki/How-to-Add-and-Edit-Pages-on-the-Wiki)
   * [Using Slack](https://github.com/Hyp-ed/hyped-2025/wiki/Using-Slack)
+* Technical Guides
+  * [Using `git` and GitHub](https://github.com/Hyp-ed/hyped-2025/wiki/Using-git-and-GitHub)
+  * [`git` Commands](https://github.com/Hyp-ed/hyped-2025/wiki/Git-Commands)
+  * [Pull Requests & Code Reviews](https://github.com/Hyp-ed/hyped-2025/wiki/Pull-Requests-&-Code-Reviews)
 * Projects & Subsystems
   * Telemetry
     * [What is Telemetry?](https://github.com/Hyp-ed/hyped-2025/wiki/What-is-Telemetry)
@@ -15,4 +19,6 @@
     * [Telemetry Development](https://github.com/Hyp-ed/hyped-2025/wiki/Telemetry-Development)
     * [Telemetry State Machine Diagram](https://github.com/Hyp-ed/hyped-2025/wiki/Telemetry-State-Machine-Diagram)
     * [How to Set Up the Telemetry Rockets](https://github.com/Hyp-ed/hyped-2025/wiki/How-to-Set-Up-the-Telemetry-Rockets)
+  * Motors and Levitation
+    * [Smooth Waves When Changing Frequency in Vector Control](https://github.com/Hyp-ed/hyped-2025/wiki/Smooth-Waves-When-Changing-Frequency-in-Vector-Control)
 * [Glossary](https://github.com/Hyp-ed/hyped-2025/wiki/Glossary)
