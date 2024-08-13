@@ -5,5 +5,7 @@
 </picture>
 
 * [Home](https://github.com/Hyp-ed/hyped-2025/wiki)
-* [How to Add and Edit Pages on the Wiki](https://github.com/Hyp-ed/hyped-2025/wiki/How-to-Add-and-Edit-Pages-on-the-Wiki)
+* Admin
+  * [How to Add and Edit Pages on the Wiki](https://github.com/Hyp-ed/hyped-2025/wiki/How-to-Add-and-Edit-Pages-on-the-Wiki)
+  * [Using Slack](https://github.com/Hyp-ed/hyped-2025/wiki/Using-Slack)
 * [Glossary](https://github.com/Hyp-ed/hyped-2025/wiki/Glossary)
