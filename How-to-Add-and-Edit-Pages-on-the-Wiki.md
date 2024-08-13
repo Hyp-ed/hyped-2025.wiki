@@ -1,5 +1,3 @@
-# How to Add and Edit Pages on the Wiki
-
 The wiki is actually a completely separate `git` repository of markdown files and images that you can clone by running:
 
 ```
