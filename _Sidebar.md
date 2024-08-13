@@ -8,4 +8,11 @@
 * Admin
   * [How to Add and Edit Pages on the Wiki](https://github.com/Hyp-ed/hyped-2025/wiki/How-to-Add-and-Edit-Pages-on-the-Wiki)
   * [Using Slack](https://github.com/Hyp-ed/hyped-2025/wiki/Using-Slack)
+* Projects & Subsystems
+  * Telemetry
+    * [What is Telemetry?](https://github.com/Hyp-ed/hyped-2025/wiki/What-is-Telemetry)
+    * [Telemetry Resources](https://github.com/Hyp-ed/hyped-2025/wiki/Telemetry-Resources)
+    * [Telemetry Development](https://github.com/Hyp-ed/hyped-2025/wiki/Telemetry-Development)
+    * [Telemetry State Machine Diagram](https://github.com/Hyp-ed/hyped-2025/wiki/Telemetry-State-Machine-Diagram)
+    * [How to Set Up the Telemetry Rockets](https://github.com/Hyp-ed/hyped-2025/wiki/How-to-Set-Up-the-Telemetry-Rockets)
 * [Glossary](https://github.com/Hyp-ed/hyped-2025/wiki/Glossary)
