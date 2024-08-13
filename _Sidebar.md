@@ -6,3 +6,4 @@
 
 * [Home](https://github.com/Hyp-ed/hyped-2025/wiki)
 * [How to Add and Edit Pages on the Wiki](https://github.com/Hyp-ed/hyped-2025/wiki/How-to-Add-and-Edit-Pages-on-the-Wiki)
+* [Glossary](https://github.com/Hyp-ed/hyped-2025/wiki/Glossary)
