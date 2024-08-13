@@ -2,7 +2,8 @@
 
 This wiki is the central knowledge base for the HYPED Software team. It contains documentation spanning all Software projects, as well as overall guidance on topics such as `git`, GitHub and C++/Rust.
 
-**Please keep this up-to-date with documentation for your projects!**
+> [!IMPORTANT]
+> Please keep this up-to-date with documentation for your projects!
 
 Before contributing, please have a quick read over the [How to Add and Edit Pages on the Wiki](https://github.com/Hyp-ed/hyped-2025/wiki/How-to-Add-and-Edit-Pages-on-the-Wiki) page.
 
