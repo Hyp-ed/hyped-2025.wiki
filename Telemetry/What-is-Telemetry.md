@@ -1,5 +1,3 @@
-# What is Telemetry?
-
 > **Definition:** the process of recording and transmitting the readings of an instrument.
 
 Telemetry is responsible for three main things:

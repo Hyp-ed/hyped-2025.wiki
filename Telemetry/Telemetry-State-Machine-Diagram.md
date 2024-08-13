@@ -1,5 +1,3 @@
-# Telemetry State Machine Diagram
-
 The Telemetry GUI features a view called "State" which displays a visual representation of the pod's state machine (using the [React Flow](https://reactflow.dev/) library).
 
 ![image](https://github.com/Hyp-ed/hyped-2024/assets/43144010/41578f94-bbd4-42d5-91ca-32e35ce2541f)
