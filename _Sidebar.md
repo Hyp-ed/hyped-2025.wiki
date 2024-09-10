@@ -13,6 +13,9 @@
   * `git`
     * [Using `git` and GitHub](https://github.com/Hyp-ed/hyped-2025/wiki/Using-git-and-GitHub)
     * [`git` Commands](https://github.com/Hyp-ed/hyped-2025/wiki/Git-Commands)
+  * Rust
+    * [Getting Started with Rust](https://github.com/Hyp-ed/hyped-2025/wiki/Getting-Started-with-Rust)
+    * [Common Rust Issues](https://github.com/Hyp-ed/hyped-2025/wiki/Common-Rust-Issues)
 * Projects & Subsystems
   * Telemetry
     * [What is Telemetry?](https://github.com/Hyp-ed/hyped-2025/wiki/What-is-Telemetry)
