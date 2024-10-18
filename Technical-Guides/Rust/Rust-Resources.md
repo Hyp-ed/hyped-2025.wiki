@@ -9,11 +9,19 @@ The Rust book is a free and open-source book written by Steve Klabnik and Carol 
 It's a fantastic resource for learning Rust, taking you through all of the fundamentals as well as the more advanced features, while being easy to read and with including exercises along the way.
 # Rustlings
 
-Rustlings is a collection of small exercises designed to get you used to reading and writing Rust, including reading and responding to compiler messages (a very important skill!).
-
-Rustlings can be found [on GitHub](https://github.com/rust-lang/rustlings). 
+Rustlings is a collection of small exercises designed to get you used to reading and writing Rust, including reading and responding to compiler messages (a very important skill!). Rustlings can be found [on GitHub](https://github.com/rust-lang/rustlings). 
 
 **I strongly recommend (as do the Rustlings team) that you work through these exercises at the same time as reading the Rust Book.** Also, it may be obvious but you will get the most out of these exercises if you **turn off AI-assistance like GitHub Copilot**.
+
+# The HYPED 2025 Workshops!
+
+The following workshops are relevant to Rust:
+
+- [Introduction to Embassy](https://github.com/Hyp-ed/workshops-2025/tree/main/02-intro_to_embassy)
+- [I2C Temperature Sensor](https://github.com/Hyp-ed/workshops-2025/tree/main/03-i2c_temp_sensor)
+
+You can find all of our workshops in the [workshops-2025](https://github.com/Hyp-ed/workshops-2025) GitHub repository.
+
 # Rust by Example
 
 [Rust by Example](https://doc.rust-lang.org/rust-by-example/) is a collection of runnable examples that illustrate various Rust concepts and standard libraries.
