@@ -35,3 +35,7 @@ irm https://github.com/probe-rs/probe-rs/releases/latest/download/probe-rs-tools
 ```
 
 You may also need to install [Zadig](https://zadig.akeo.ie/), which is used to select "WinUSB" as the driver for your STM board if you face issues with the board not being detected. (See [here](https://probe.rs/docs/getting-started/probe-setup/#windows%3A-winusb-drivers).)
+
+# Embassy
+
+We use [Embassy](https://embassy.dev/) in our codebase, which is a "next-generation framework for embedded applications". It abstracts away our hardware and exposes it with a nice API. You can learn more about Embassy on [this Wiki page]().

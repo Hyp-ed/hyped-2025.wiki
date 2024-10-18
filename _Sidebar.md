@@ -16,7 +16,14 @@
   * Rust
     * [Getting Started with Rust](https://github.com/Hyp-ed/hyped-2025/wiki/Getting-Started-with-Rust)
     * [Common Rust Issues](https://github.com/Hyp-ed/hyped-2025/wiki/Common-Rust-Issues)
+    * [Rust Resources](https://github.com/Hyp-ed/hyped-2025/wiki/Rust-Resources)
 * Projects & Subsystems
+  * Infrastructure
+    * [CAN Communication](https://github.com/Hyp-ed/hyped-2025/wiki/CAN-Communication)
+    * [Debugger](https://github.com/Hyp-ed/hyped-2025/wiki/Debugger)
+    * [MQTT](https://github.com/Hyp-ed/hyped-2025/wiki/MQTT)
+  * Sensors
+    * [IO](https://github.com/Hyp-ed/hyped-2025/wiki/IO)
   * Telemetry
     * [What is Telemetry?](https://github.com/Hyp-ed/hyped-2025/wiki/What-is-Telemetry)
     * [Telemetry Resources](https://github.com/Hyp-ed/hyped-2025/wiki/Telemetry-Resources)
