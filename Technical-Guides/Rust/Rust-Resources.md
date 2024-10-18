@@ -2,6 +2,8 @@ This page details some of the places to look for learning Rust.
 
 # The Rust Book
 
+<image src="https://github.com/user-attachments/assets/a7e8ad6a-f22d-4a2c-b61f-e62aa7bd4509" width="200px" alt="the front cover of the rust book">
+
 The Rust book is a free and open-source book written by Steve Klabnik and Carol Nichols, with contributions from the Rust Community. It is available to read online at [https://doc.rust-lang.org/book/](https://doc.rust-lang.org/book/). It is also available to buy as a physical book!
 
 It's a fantastic resource for learning Rust, taking you through all of the fundamentals as well as the more advanced features, while being easy to read and with including exercises along the way.
