@@ -17,7 +17,7 @@
     * [Getting Started with Rust](https://github.com/Hyp-ed/hyped-2025/wiki/Getting-Started-with-Rust)
     * [Common Rust Issues](https://github.com/Hyp-ed/hyped-2025/wiki/Common-Rust-Issues)
     * [Rust Resources](https://github.com/Hyp-ed/hyped-2025/wiki/Rust-Resources)
-    * [Embassy](https://github.com/Hyp-ed/hyped-2025/wiki/Rust-Resources)
+    * [Embassy](https://github.com/Hyp-ed/hyped-2025/wiki/Embassy)
 * Projects & Subsystems
   * Infrastructure
     * [CAN Communication](https://github.com/Hyp-ed/hyped-2025/wiki/CAN-Communication)
