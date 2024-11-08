@@ -19,7 +19,7 @@
 1. Connect 5V and ground on each transceiver to a power supply or from the 5V pin on one of the STM32 boards or BBBs.
 2. Connect CANH to CANH and CANL to CANL across the transceivers
 
-> [!note] Terminating Resistors
+> [!NOTE]
 > Each end of the CAN bus should have a 120 Ohm resistor bridging CANH and CANL.
 > 
 > The CAN transceiver breakout boards have a 120 Ohm resistor built-in, so there's nothing that needs to happen here. If you have any non-terminal transceivers, then the onboard resistors will have to be de-soldered.
