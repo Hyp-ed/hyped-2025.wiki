@@ -33,7 +33,7 @@ You can find the pinout for this board [here](https://os.mbed.com/platforms/ST-N
 
 ### BBB (BeagleBone Black)
 
-![[bbb-pinout.png]]
+![image](https://github.com/user-attachments/assets/f47ae621-ff1e-4d7d-98e8-8d406094d9eb)
 
 1. Connect CTX and CRX pins on the transceiver to the DCAN1_RX and DCAN1_TX pins on the BBB.
 
